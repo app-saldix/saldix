@@ -1,0 +1,36 @@
+﻿export const AppUI = {
+  color: {
+    primary: "#1F6F78",
+    primaryDark: "#153E46",
+    success: "#2E9E6F",
+    successSoft: "#DDF5E8",
+    danger: "#C05A50",
+    dangerSoft: "#F9E2DE",
+    warning: "#D48A2C",
+    warningSoft: "#F9E7C8",
+    accent: "#E0A458",
+    background: "#F4EFE7",
+    surface: "#FFFDF9",
+    text: "#1A2E35",
+    textMuted: "#6A7B80",
+    border: "#D9D0C3",
+    borderStrong: "#BFAE98",
+    overlay: "rgba(26, 46, 53, 0.58)",
+  },
+  radius: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    pill: 999,
+  },
+  spacing: {
+    xs: 6,
+    sm: 10,
+    md: 14,
+    lg: 18,
+    xl: 24,
+  },
+  layout: {
+    maxWidth: 960,
+  },
+} as const;
