@@ -210,7 +210,7 @@ export default function Dashboard() {
 
   async function exportarXlsDados() {
     if (!isWeb) {
-      Alert.alert("XLS", "exportação XLS disponivel apenas no Web por enquanto.");
+      Alert.alert("XLS", "Exportação XLS disponível apenas no Web por enquanto.");
       return;
     }
 
@@ -402,7 +402,7 @@ export default function Dashboard() {
           const parsed = JSON.parse(text);
           const validAtéd = validateBackupPayload(parsed);
           if (!validAtéd.ok) {
-            Alert.alert("Restaurar", "Arquivo de backup invalido.");
+      Alert.alert("Restaurar", "Arquivo de backup inválido.");
             return;
           }
 
@@ -465,7 +465,7 @@ export default function Dashboard() {
         const parsed = JSON.parse(text);
         const validAtéd = validateBackupPayload(parsed);
         if (!validAtéd.ok) {
-          Alert.alert("Restaurar", "Arquivo de backup invalido.");
+        Alert.alert("Restaurar", "Arquivo de backup inválido.");
           return;
         }
 
@@ -526,7 +526,7 @@ export default function Dashboard() {
     }
 
     if (!nova) {
-      Alert.alert("Senha", "Informe a nNova senha.");
+      Alert.alert("Senha", "Informe a nova senha.");
       return;
     }
 

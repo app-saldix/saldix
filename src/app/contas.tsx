@@ -295,7 +295,7 @@ export default function Contas() {
 
     const valor = currencyInputToNumber(valorTransferencia);
     if (valor <= 0) {
-      Alert.alert("Informe um valor valido para transferencia");
+      Alert.alert("Informe um valor válido para transferência");
       return;
     }
 
@@ -437,7 +437,7 @@ export default function Contas() {
       </Pressable>
 
       <View style={styles.cardBox}>
-        <Text style={styles.cardTitle}>Transferencia entre contas</Text>
+      <Text style={styles.cardTitle}>Transferência entre contas</Text>
 
         <Text style={styles.label}>Conta de origem</Text>
         <View style={styles.pickerWrap}>
@@ -460,7 +460,7 @@ export default function Contas() {
         </View>
 
         <TextInput
-          placeholder="Valor da transferencia"
+        placeholder="Valor da transferência"
           value={valorTransferencia}
           onChangeText={(v) => setValorTransferencia(formatCurrencyInput(v))}
           keyboardType="numeric" selectTextOnFocus
@@ -495,9 +495,9 @@ export default function Contas() {
 
         <View style={styles.historyWrap}>
           <View style={styles.cardBox}>
-            <Text style={styles.cardTitle}>Ultimas transferencias</Text>
+      <Text style={styles.cardTitle}>Últimas transferências</Text>
             {transferencias.length === 0 ? (
-              <Text style={styles.historyEmpty}>Nenhuma transferencia registrada.</Text>
+        <Text style={styles.historyEmpty}>Nenhuma transferência registrada.</Text>
             ) : (
               transferencias.slice(0, 8).map((t) => {
                 const origem = contas.find((c) => c.id === t.origemId)?.nome || "Conta";

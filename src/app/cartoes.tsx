@@ -159,7 +159,7 @@ export default function Cartoes() {
 
   async function remover(id: string) {
     const confirmar = await new Promise<boolean>((resolve) => {
-      Alert.alert("Remover cartao", "Deseja mesmo remover este cartao?", [
+  Alert.alert("Remover cartão", "Deseja mesmo remover este cartão?", [
         { text: "Nao", style: "cancel", onPress: () => resolve(false) },
         { text: "Sim", style: "destructive", onPress: () => resolve(true) },
       ]);
@@ -191,10 +191,10 @@ export default function Cartoes() {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={[styles.screenContent, { paddingBottom: Math.max(insets.bottom + 72, 112) }]}>
       <View style={[styles.container, { maxWidth: AppUI.layout.maxWidth }]}>
-        <Text style={styles.title}>Cartoes de Credito</Text>
+      <Text style={styles.title}>Cartões de Crédito</Text>
 
         <View style={styles.formCard}>
-          <TextInput placeholder="Nome do Cartao" value={nome} onChangeText={setNome} style={styles.input} placeholderTextColor={AppUI.color.textMuted} />
+      <TextInput placeholder="Nome do Cartão" value={nome} onChangeText={setNome} style={styles.input} placeholderTextColor={AppUI.color.textMuted} />
           <TextInput placeholder="Banco" value={banco} onChangeText={setBanco} style={styles.input} placeholderTextColor={AppUI.color.textMuted} />
           <TextInput
             placeholder="**** 1234"
@@ -237,7 +237,7 @@ export default function Cartoes() {
           />
 
           <Pressable disabled={saving} onPress={adicionar} style={({ pressed }) => [styles.primaryBtn, (pressed || saving) && styles.pressed]}>
-            <Text style={styles.primaryBtnText}>{saving ? "Salvando..." : "Adicionar Cartao"}</Text>
+        <Text style={styles.primaryBtnText}>{saving ? "Salvando..." : "Adicionar Cartão"}</Text>
           </Pressable>
         </View>
 
@@ -263,7 +263,7 @@ export default function Cartoes() {
                 </View>
 
                 <Text style={[styles.available, { color: disponivel >= 0 ? AppUI.color.success : AppUI.color.danger }]}>
-                  Disponivel: {money(disponivel)}
+                      Disponível: {money(disponivel)}
                 </Text>
 
                 <Pressable
@@ -290,9 +290,9 @@ export default function Cartoes() {
       <Modal visible={editOpen} transparent animationType="fade">
         <View style={styles.modalOverlay}>
           <View style={styles.modalCard}>
-            <Text style={styles.modalTitle}>Editar Cartao</Text>
+          <Text style={styles.modalTitle}>Editar Cartão</Text>
 
-            <TextInput placeholder="Nome do Cartao" value={editNome} onChangeText={setEditNome} style={styles.input} placeholderTextColor={AppUI.color.textMuted} />
+          <TextInput placeholder="Nome do Cartão" value={editNome} onChangeText={setEditNome} style={styles.input} placeholderTextColor={AppUI.color.textMuted} />
             <TextInput placeholder="Banco" value={editBanco} onChangeText={setEditBanco} style={styles.input} placeholderTextColor={AppUI.color.textMuted} />
             <TextInput
               placeholder="**** 1234"

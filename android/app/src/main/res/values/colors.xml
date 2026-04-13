@@ -1,0 +1,6 @@
+﻿<resources>
+  <color name="splashscreen_background">#153E46</color>
+  <color name="iconBackground">#F4EFE7</color>
+  <color name="colorPrimary">#023c69</color>
+  <color name="navigationBarBackground">#202124</color>
+</resources>

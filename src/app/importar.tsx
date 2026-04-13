@@ -68,7 +68,7 @@ export default function ImportarXls() {
 
   function baixarModeloXls() {
     if (Platform.OS !== "web") {
-      Alert.alert("Importação", "Download do modelo disponivel apenas no Web.");
+    Alert.alert("Importação", "Download do modelo disponível apenas no Web.");
       return;
     }
     const rows = [
@@ -133,7 +133,7 @@ export default function ImportarXls() {
 
   async function escolherArquivo() {
     if (Platform.OS !== "web" || typeof document === "undefined") {
-      Alert.alert("Importação", "Importação .xls disponivel apenas no Web.");
+    Alert.alert("Importação", "Importação .xls disponível apenas no Web.");
       return;
     }
 
@@ -225,7 +225,7 @@ export default function ImportarXls() {
       await salvarContasReceber([...receitas, ...novasReceitas]);
       await salvarContas([...despesas, ...novasDespesas]);
 
-      Alert.alert("Importação concluida", `Receitas: ${novasReceitas.length} | Despesas: ${novasDespesas.length}`);
+    Alert.alert("Importação concluída", `Receitas: ${novasReceitas.length} | Despesas: ${novasDespesas.length}`);
       setValidRows([]);
       setErrors([]);
     } finally {
