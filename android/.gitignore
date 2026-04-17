@@ -10,6 +10,7 @@ build/
 local.properties
 keystore.properties
 *.keystore
+app/src/main/assets/adi-registration.properties
 *.iml
 *.hprof
 .cxx/
